@@ -1,6 +1,6 @@
 # 🧪 Simulated AWS S3 Event Notifications with LocalStack & Terraform
 
-This repository demonstrates how to use [LocalStack](https://localstack.cloud fake AWS services locally, specifically to simulate **S3 event notifications**. This setup is ideal for testing and development workflows without incurring AWS costs or requiring internet access.
+This repository demonstrates how to use [LocalStack](https://localstack.cloud) to fake AWS services locally, specifically to simulate **S3 event notifications**. This setup is ideal for testing and development workflows without incurring AWS costs or requiring internet access.
 
 ## 📦 What’s Included
 
